@@ -67,6 +67,12 @@ payload:
 
 # 机场订阅
   - DOMAIN, profile.honeyvora.com
+  # 节点服务器域名（更新订阅/测速必须直连，避免被 clash 代理套娃）
+  - DOMAIN-SUFFIX,catcat321.com
+  - DOMAIN-SUFFIX,travelmapjournal.com
+  - DOMAIN-SUFFIX,siiverleafglow.com
+  - DOMAIN-SUFFIX,silverleafglow.com
+  - DOMAIN-SUFFIX,tube-cat.com
 
 # Steam
   - DOMAIN-SUFFIX,cm.steampowered.com
